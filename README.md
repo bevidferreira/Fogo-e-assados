@@ -1,11 +1,35 @@
-<div align="center">
+# Fogo & Tradição
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Assados com Sabor de Casa.**
 
-  <h1>Built with AI Studio</h2>
+Website comercial estático para a empresa angolana **Fogo & Tradição**, especializada em carnes e assados tradicionais, com encomenda direta pelo WhatsApp (`+244 928 727 218`).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Estrutura do Projeto
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```text
+fogo-tradicao/
+├── index.html
+├── assets/
+│   ├── images/
+│   │   ├── leitao-assado.jpg
+│   │   ├── cabrito-assado.jpg
+│   │   ├── pato-assado.jpg
+│   │   ├── tabua-assados.jpg
+│   │   ├── cabaz-familia-feliz.jpg
+│   │   └── cabaz-celebracao-especial.jpg
+│   └── icons/
+│       ├── favicon.svg
+│       └── whatsapp.svg
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── README.md
+```
 
-</div>
+## Publicação no GitHub Pages
+
+1. Carregue os ficheiros (`index.html`, `assets/`, `css/`, `js/`, `README.md`) para um repositório no GitHub.
+2. No repositório, aceda a **Settings → Pages**.
+3. Em **Build and deployment**, selecione **Deploy from a branch**, escolha a branch `main` e a pasta `/ (root)`.
+4. Guarde as alterações. Todos os caminhos são relativos e não requerem Node.js, servidor ou instalação de pacotes.

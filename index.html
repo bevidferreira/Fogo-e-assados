@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="pt-AO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fogo &amp; Tradição — Assados com Sabor de Casa</title>
+    <meta
+      name="description"
+      content="Fogo &amp; Tradição — Assados com Sabor de Casa. Vitrine digital de carnes e assados tradicionais angolanos com encomenda direta pelo WhatsApp."
+    />
+    <meta property="og:title" content="Fogo &amp; Tradição — Assados com Sabor de Casa" />
+    <meta
+      property="og:description"
+      content="Carnes e assados tradicionais angolanos preparados com mestria. Consulte o cardápio e encomende diretamente pelo WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand-wordmark">Fogo &amp; Tradição</a>
+
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <a href="#inicio" class="nav-link">Início</a>
+          <a href="#cardapio" class="nav-link">Cardápio</a>
+          <a href="#cabazes" class="nav-link">Cabazes</a>
+          <a href="#contactos" class="nav-link">Contactos</a>
+        </nav>
+
+        <a
+          href="https://wa.me/244928727218"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary header-cta"
+          data-whatsapp-direct
+          data-whatsapp-text="Olá, Fogo &amp; Tradição! Gostaria de fazer uma encomenda. Podem confirmar a disponibilidade?"
+        >
+          Fazer Encomenda
+        </a>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav id="mobile-menu" class="mobile-nav" aria-label="Menu móvel" hidden>
+      <a href="#inicio" class="mobile-nav-link">Início</a>
+      <a href="#cardapio" class="mobile-nav-link">Cardápio</a>
+      <a href="#cabazes" class="mobile-nav-link">Cabazes</a>
+      <a href="#contactos" class="mobile-nav-link">Contactos</a>
+      <a
+        href="https://wa.me/244928727218"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+        data-whatsapp-direct
+        data-whatsapp-text="Olá, Fogo &amp; Tradição! Gostaria de fazer uma encomenda. Podem confirmar a disponibilidade?"
+      >
+        Fazer Encomenda
+      </a>
+    </nav>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-media">
+          <img
+            src="assets/images/leitao-assado.jpg"
+            alt="Leitão assado tradicional com pele dourada e estaladiça em tábua de madeira"
+            class="hero-img"
+            referrerpolicy="no-referrer"
+            data-fallback-id="hero-fallback"
+          />
+          <div id="hero-fallback" class="media-fallback" hidden>
+            <span>Fogo &amp; Tradição</span>
+          </div>
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <p class="hero-kicker">Fogo &amp; Tradição · Assados com Sabor de Casa.</p>
+          <h1 class="hero-title">O verdadeiro sabor dos assados!</h1>
+          <p class="hero-subtitle">Sabores que unem famílias e amigos.</p>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn btn-primary">Explorar Cardápio</a>
+            <a
+              href="https://wa.me/244928727218"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              data-whatsapp-direct
+              data-whatsapp-text="Olá, Fogo &amp; Tradição! Gostaria de encomendar um dos vossos assados. Podem confirmar a disponibilidade?"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.84.5 3.63 1.44 5.2L2 22l4.94-1.4A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.13c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.08.15.13.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.07 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/>
+              </svg>
+              Encomendar pelo WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="cardapio" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Especialidades da Casa</p>
+            <h2 class="section-title">Cardápio</h2>
+            <p class="section-subtitle">
+              Escolha o produto e o tamanho pretendido para encomendar diretamente pelo WhatsApp.
+            </p>
+          </div>
+
+          <div class="menu-grid">
+            <!-- 1. Leitão Assado -->
+            <article class="product-card" data-product-card data-product-name="Leitão Assado">
+              <div class="product-media">
+                <img
+                  src="assets/images/leitao-assado.jpg"
+                  alt="Leitão Assado tradicional"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-id="fallback-leitao"
+                />
+                <div id="fallback-leitao" class="media-fallback" hidden>
+                  <span>Leitão Assado</span>
+                </div>
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Leitão Assado</h3>
+                <div class="size-list" role="radiogroup" aria-label="Tamanhos para Leitão Assado">
+                  <button
+                    type="button"
+                    class="size-option is-selected"
+                    role="radio"
+                    aria-checked="true"
+                    data-size-option
+                    data-size="Inteiro"
+                    data-price="100.000 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>Inteiro</span>
+                    </span>
+                    <span class="size-price">100.000 Kz</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="size-option"
+                    role="radio"
+                    aria-checked="false"
+                    data-size-option
+                    data-size="1/2"
+                    data-price="50.000 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>1/2</span>
+                    </span>
+                    <span class="size-price">50.000 Kz</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="size-option"
+                    role="radio"
+                    aria-checked="false"
+                    data-size-option
+                    data-size="1/4"
+                    data-price="25.000 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>1/4</span>
+                    </span>
+                    <span class="size-price">25.000 Kz</span>
+                  </button>
+                </div>
+                <div class="product-actions">
+                  <a
+                    href="https://wa.me/244928727218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                    data-order-button
+                  >
+                    Encomendar
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Cabrito Assado -->
+            <article class="product-card" data-product-card data-product-name="Cabrito Assado">
+              <div class="product-media">
+                <img
+                  src="assets/images/cabrito-assado.jpg"
+                  alt="Cabrito Assado tradicional"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-id="fallback-cabrito"
+                />
+                <div id="fallback-cabrito" class="media-fallback" hidden>
+                  <span>Cabrito Assado</span>
+                </div>
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Cabrito Assado</h3>
+                <div class="size-list" role="radiogroup" aria-label="Tamanhos para Cabrito Assado">
+                  <button
+                    type="button"
+                    class="size-option is-selected"
+                    role="radio"
+                    aria-checked="true"
+                    data-size-option
+                    data-size="Inteiro"
+                    data-price="120.000 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>Inteiro</span>
+                    </span>
+                    <span class="size-price">120.000 Kz</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="size-option"
+                    role="radio"
+                    aria-checked="false"
+                    data-size-option
+                    data-size="1/2"
+                    data-price="60.000 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>1/2</span>
+                    </span>
+                    <span class="size-price">60.000 Kz</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="size-option"
+                    role="radio"
+                    aria-checked="false"
+                    data-size-option
+                    data-size="1/4"
+                    data-price="30.000 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>1/4</span>
+                    </span>
+                    <span class="size-price">30.000 Kz</span>
+                  </button>
+                </div>
+                <div class="product-actions">
+                  <a
+                    href="https://wa.me/244928727218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                    data-order-button
+                  >
+                    Encomendar
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Pato Assado -->
+            <article class="product-card" data-product-card data-product-name="Pato Assado">
+              <div class="product-media">
+                <img
+                  src="assets/images/pato-assado.jpg"
+                  alt="Pato Assado tradicional"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-id="fallback-pato"
+                />
+                <div id="fallback-pato" class="media-fallback" hidden>
+                  <span>Pato Assado</span>
+                </div>
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Pato Assado</h3>
+                <div class="size-list" role="radiogroup" aria-label="Tamanhos para Pato Assado">
+                  <button
+                    type="button"
+                    class="size-option is-selected"
+                    role="radio"
+                    aria-checked="true"
+                    data-size-option
+                    data-size="Inteiro"
+                    data-price="35.000 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>Inteiro</span>
+                    </span>
+                    <span class="size-price">35.000 Kz</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="size-option"
+                    role="radio"
+                    aria-checked="false"
+                    data-size-option
+                    data-size="1/2"
+                    data-price="17.500 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>1/2</span>
+                    </span>
+                    <span class="size-price">17.500 Kz</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="size-option"
+                    role="radio"
+                    aria-checked="false"
+                    data-size-option
+                    data-size="1/4"
+                    data-price="8.500 Kz"
+                  >
+                    <span class="size-label-wrap">
+                      <span class="size-radio" aria-hidden="true"></span>
+                      <span>1/4</span>
+                    </span>
+                    <span class="size-price">8.500 Kz</span>
+                  </button>
+                </div>
+                <div class="product-actions">
+                  <a
+                    href="https://wa.me/244928727218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                    data-order-button
+                  >
+                    Encomendar
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Tábua de Assados -->
+            <article
+              class="product-card"
+              data-product-card
+              data-product-name="Tábua de Assados"
+              data-fixed-price="50.000 Kz"
+            >
+              <div class="product-media">
+                <img
+                  src="assets/images/tabua-assados.jpg"
+                  alt="Tábua de Assados com leitão, cabrito, pato, batatas fritas, molho e vinagrete"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-id="fallback-tabua"
+                />
+                <div id="fallback-tabua" class="media-fallback" hidden>
+                  <span>Tábua de Assados</span>
+                </div>
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">Tábua de Assados</h3>
+                <div class="single-price-block">
+                  <div class="single-price-row">
+                    <span class="single-price-label">Preço</span>
+                    <span class="single-price-value">50.000 Kz</span>
+                  </div>
+                  <p class="single-price-includes">
+                    Inclui leitão, cabrito, pato, batatas fritas, molho e vinagrete.
+                  </p>
+                </div>
+                <div class="product-actions">
+                  <a
+                    href="https://wa.me/244928727218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                    data-order-button
+                  >
+                    Encomendar
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Peru Assado (Mediante consulta de preço) -->
+          <article
+            class="inquiry-card"
+            data-product-card
+            data-product-name="Peru Assado"
+            data-custom-message="Olá, Fogo &amp; Tradição! Gostaria de consultar o preço e encomendar Peru Assado. Gostaria de confirmar a disponibilidade."
+          >
+            <div class="inquiry-left">
+              <div class="inquiry-emblem" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2c1 3-2 5-2 8a4 4 0 0 0 8 0c0-2-1.5-4-3-6"/>
+                  <path d="M5 17h14"/>
+                  <path d="M3 20h18"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="inquiry-title">Peru Assado</h3>
+                <p class="inquiry-price">Mediante consulta de preço</p>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/244928727218"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              data-order-button
+            >
+              Encomendar
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section id="cabazes" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Para Partilhar</p>
+            <h2 class="section-title">Cabazes Especiais</h2>
+            <p class="section-subtitle">
+              Refeições completas preparadas para reunir a família e celebrar ocasiões especiais.
+            </p>
+          </div>
+
+          <div class="cabazes-grid">
+            <!-- Cabaz Família Feliz -->
+            <article class="cabaz-card">
+              <div class="cabaz-media">
+                <img
+                  src="assets/images/cabaz-familia-feliz.jpg"
+                  alt="Cabaz Família Feliz com peru assado, leitão, cabrito, salada, batatas e molho especial"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-id="fallback-cabaz-familia"
+                />
+                <div id="fallback-cabaz-familia" class="media-fallback" hidden>
+                  <span>Cabaz Família Feliz</span>
+                </div>
+              </div>
+              <div class="cabaz-body">
+                <div class="cabaz-header">
+                  <h3 class="cabaz-title">Cabaz Família Feliz</h3>
+                  <span class="cabaz-price">200.000 Kz</span>
+                </div>
+                <ul class="cabaz-list">
+                  <li>1 peru assado (3,8 kg)</li>
+                  <li>1/2 leitão assado</li>
+                  <li>1/2 cabrito assado</li>
+                  <li>Salada e batatas</li>
+                  <li>Molho especial</li>
+                  <li class="cabaz-capacity">Ideal para 6 a 8 pessoas.</li>
+                </ul>
+                <div class="cabaz-actions">
+                  <a
+                    href="https://wa.me/244928727218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary"
+                    data-cabaz-button
+                    data-cabaz-name="Cabaz Família Feliz"
+                    data-cabaz-price="200.000 Kz"
+                  >
+                    Encomendar Cabaz
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Cabaz Celebração Especial -->
+            <article class="cabaz-card cabaz-card-featured">
+              <div class="cabaz-media">
+                <img
+                  src="assets/images/cabaz-celebracao-especial.jpg"
+                  alt="Cabaz Celebração Especial com peru assado, leitão inteiro, cabrito inteiro, pato assado e acompanhamentos"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  data-fallback-id="fallback-cabaz-celebracao"
+                />
+                <div id="fallback-cabaz-celebracao" class="media-fallback" hidden>
+                  <span>Cabaz Celebração Especial</span>
+                </div>
+              </div>
+              <div class="cabaz-body">
+                <div class="cabaz-header">
+                  <h3 class="cabaz-title">Cabaz Celebração Especial</h3>
+                  <span class="cabaz-price">400.000 Kz</span>
+                </div>
+                <ul class="cabaz-list">
+                  <li>1 peru assado (3,8 kg)</li>
+                  <li>1 leitão inteiro assado</li>
+                  <li>1 cabrito inteiro assado</li>
+                  <li>1 pato assado</li>
+                  <li>Saladas variadas</li>
+                  <li>Batatas fritas</li>
+                  <li>Molho especial</li>
+                  <li class="cabaz-capacity">Ideal para 10 a 15 pessoas.</li>
+                </ul>
+                <div class="cabaz-actions">
+                  <a
+                    href="https://wa.me/244928727218"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-accent"
+                    data-cabaz-button
+                    data-cabaz-name="Cabaz Celebração Especial"
+                    data-cabaz-price="400.000 Kz"
+                  >
+                    Encomendar Cabaz
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contactos" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Atendimento Direto</p>
+            <h2 class="section-title">Contactos</h2>
+          </div>
+
+          <div class="contact-box">
+            <div>
+              <h3 class="contact-brand">Fogo &amp; Tradição</h3>
+              <p class="contact-phone">WhatsApp: +244 928 727 218</p>
+            </div>
+            <a
+              href="https://wa.me/244928727218"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              data-whatsapp-direct
+              data-whatsapp-text="Olá, Fogo &amp; Tradição! Gostaria de falar convosco para fazer uma encomenda."
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.84.5 3.63 1.44 5.2L2 22l4.94-1.4A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.13c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.08.15.13.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.07 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/>
+              </svg>
+              Contactar pelo WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-brand">
+          <strong>Fogo &amp; Tradição</strong> — Assados com Sabor de Casa.
+        </p>
+        <nav class="footer-links" aria-label="Atalhos do rodapé">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#cabazes">Cabazes</a>
+          <a
+            href="https://wa.me/244928727218"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-whatsapp-direct
+            data-whatsapp-text="Olá, Fogo &amp; Tradição! Gostaria de confirmar a disponibilidade para uma encomenda."
+          >
+            WhatsApp
+          </a>
+        </nav>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/244928727218"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="whatsapp-float"
+      aria-label="Encomendar pelo WhatsApp"
+      data-whatsapp-direct
+      data-whatsapp-text="Olá, Fogo &amp; Tradição! Gostaria de fazer uma encomenda pelo WhatsApp."
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.84.5 3.63 1.44 5.2L2 22l4.94-1.4A10.02 10.02 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.13c-.25.7-1.43 1.34-1.99 1.41-.51.07-1.15.1-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.08.15.13.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.07 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/>
+      </svg>
+    </a>
+  </body>
+</html>

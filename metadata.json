@@ -1,0 +1,6 @@
+{
+  "name": "Fogo & Tradição",
+  "description": "Fogo & Tradição — Assados com Sabor de Casa. Vitrine digital de carnes e assados tradicionais angolanos com encomenda direta pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
